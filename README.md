@@ -1,1 +1,1 @@
-![JRMcodegit](banner-animado.gif)
+![JRMcodegit](banner.png)
